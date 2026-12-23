@@ -131,9 +131,8 @@ The Power BI dashboard provides an interactive view of customer shopping behavio
 
 **Dashboard Preview**
 
-![Customer Shopping Behavior Power BI Dashboard](screenshots/dashboard_preview.png)
+![Customer Shopping Behavior Power BI Dashboard](screenshots/dashboard.png)
 
-*Note: If your actual dashboard screenshot has a different filename, replace `dashboard_preview.png` with that exact filename.*
 
 ## 💡 7. Business Value & Key Learnings
 
